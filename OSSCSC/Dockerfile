@@ -1,3 +1,4 @@
+# RST-cve-2026-142748: force rebuild to pull patched mcr.microsoft.com/dotnet/framework/aspnet:4.8-windowsservercore-ltsc2019 base image (fixes .NET Framework RCE, CVSS 9.8)
 #Depending on the operating system of the host machines(s) that will build or run the containers, the image specified in the FROM statement may need to be changed.
 #For more information, please see https://aka.ms/containercompat 
 
